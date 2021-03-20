@@ -2,6 +2,8 @@
 The setting conversion with Camera2 Mod is tentatively implemented.  
 Please note the version at that time as the configuration file may change due to mutual updates.  
 
+### From the right-click menu on the Beat Saber desktop screen of CameraPlus, press the Camera 2 Converter button to open the following menu.  
+
 ![ConvertCamera2Setting](https://github.com/Snow1226/CameraPlus/blob/master/img/4.9.0_Menu_Cam2.png)
 # Export
 Select (1) and (2) and press the button (3).  
