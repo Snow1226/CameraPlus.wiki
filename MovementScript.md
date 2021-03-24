@@ -12,6 +12,9 @@ ex)
 1. default [ "y" : 1.75, ]  
 2. double quotes [ "y" : "1,75", ]  
 
+## About the description content
+Since there is a comment for explanation, it will not work even if you copy the following.  
+A sample script with the same content is generated when CameraPlus is started.  
 ```xml
 {
     "ActiveInPauseMenu": true,     //"ActiveInPauseMenu": Determines whether the camera pauses when pausing the game.
@@ -44,6 +47,7 @@ ex)
         "EaseTransition": true     //"EaseTransition"   : If false, the transition between start / end will be linear. Otherwise, the transition is slower from the beginning to the end and faster.
 
     }
+    ]
 }
 ```
 ## FAQ
