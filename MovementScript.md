@@ -5,7 +5,13 @@ ex)
 1. movementScriptpath = "C:\Program Files(x86)\Steam\steamapps\common\Beat Saber\UserData\CameraPlus\Scripts\ExampleMovementScript.json"
 2. movementScriptpath = "ExampleMovementScript.json"
 
-If the move script doesn't work, enclose the number in double quotation marks. Also, use commas for decimal points.
+## Users of regions that use commas for the decimal point
+By definition in the JSON file, the decimal point must use a dot.  
+If you really want to use a comma for the decimal point, enclose the number in double quotes. Encode on the CameraPlus side.
+ex)  
+1. default [ "y" : 1.75, ]  
+2. double quotes [ "y" : "1,75", ]  
+
 ```xml
 {
     "ActiveInPauseMenu": true,     //"ActiveInPauseMenu": Determines whether the camera pauses when pausing the game.
@@ -39,3 +45,33 @@ If the move script doesn't work, enclose the number in double quotation marks. A
 
     }
 }
+```
+## FAQ
+### Q1. The sample script does not work.
+A1. If the old sample script remains  
+The correct one is not generated.  
+In the past, scripts that didn't work without uncommenting or scripts with typo were sometimes attached.  
+Sorry to trouble you, but if you delete the sample script once and start the game again, the correct one will be generated.  
+
+### Q2. Doesn't work  
+A2. I think it's a syntax mistake.  
+Beat Saber/Logs/CameraPlus/\_latest.log  
+If you look at, there is a high possibility that a syntax error is described.  
+  
+### Q3. It worked in previous versions, but it stopped working.  
+A3. I think it's a syntax mistake.  
+Since v4.5.0, the JSON conversion library has been adapted to the game.  
+Therefore, the syntax check is strict.  
+Rather, it is abnormal that it was working before.  
+
+### Q4. No error, but it doesn't work
+A4. If you want to operate on the menu screen, you need to use the Unity timer. Please change the setting.  
+
+### Checked the above, but it doesn't work.
+Please contact us from the [Issue](https://github.com/Snow1226/CameraPlus/issues) page.  
+At that time,  
+- Is the dot or comma used for the decimal point?
+- Log when it doesn't work.
+- Scripts that don't work.  
+
+Please specify the above three points.  
