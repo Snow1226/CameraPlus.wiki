@@ -14,7 +14,7 @@ VMCの詳細設定からOSCモーションで受信を有効にするチェッ�
 
 **VMCを同じPCで動かしているものとしての説明です。**  
 CameraPlusのExternnal LinkageメニューのSenderを押し、Addressが127.0.0.1、ポートがVMCと同じになっているのを確認してください。  
-VMCをフリーカメラモードに設定するとカメラ位置情報はCamera Plusから送信され、CameraPlusの画面レイアウトと同じになります。  
+CameraPlusがSenderに設定すると、カメラ位置情報はCameraPlusから送信され、VMCの画面状態がCameraPlusの画面レイアウトと同じになります。  
 
 ### 2）Receiverボタン
 この機能には[VMCAvatar Mod](https://github.com/nagatsuki/VMCAvatar-BS)が必要です。  
