@@ -16,7 +16,7 @@ Check Enable OSC motion receiver of VMC Protocol Motion receiver from Setting of
 
 Press Sender in the External Linkage menu of CameraPlus, and enter the number displayed by the Check IP button of VMC in the Address below, 127.0.0.1 if you are running VMC on the same PC, or if you are running on another PC. Please give me.
 Also, enter the Port described in **VMC** in Port.  
-When **VMC** is set to free camera mode, location information is sent from Camera Plus and it becomes the same as the screen layout of Camera Plus.  
+location information is sent from CameraPlus and **VMC** layout becomes the same as the screen layout of CameraPlus.  
 
 ### 2) Receiver Button
 This feature requires [VMCAvatar Mod](https://github.com/nagatsuki/VMCAvatar-BS).  
