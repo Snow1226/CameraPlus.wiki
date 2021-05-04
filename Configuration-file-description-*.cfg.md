@@ -17,24 +17,19 @@ Edit that file to configure CameraPlus:
 | **thirdPerson**               | Whether third person camera is enabled                                                          |
 | **showThirdPersonCamera**     | Whether or not the third person preview camera is visible                                       |
 | **use360Camera**              | Whether the 360 camera is used                                                                  |
-| **posx**                      | X position of third person camera                                                               |
-| **posy**                      | Y position of third person camera                                                               |
-| **posz**                      | Z position of third person camera                                                               |
-| **angx**                      | X rotation of third person camera                                                               |
-| **angy**                      | Y rotation of third person camera                                                               |
-| **angz**                      | Z rotation of third person camera                                                               |
+| **turnToHead**                | will point the camera at the HMD.                                                               |
+| **posx**                      | X position of third person camera (incluede 360deg)                                             |
+| **posy**                      | Y position of third person camera (incluede 360deg)                                             |
+| **posz**                      | Z position of third person camera (incluede 360deg)                                             |
+| **angx**                      | X rotation of third person camera (incluede 360deg)                                             |
+| **angy**                      | Y rotation of third person camera (incluede 360deg)                                             |
+| **angz**                      | Z rotation of third person camera (incluede 360deg)                                             |
 | **firstPersonPosOffsetX**     | X position offset of first person camera                                                        |
 | **firstPersonPosOffsetY**     | Y position offset of first person camera                                                        |
 | **firstPersonPosOffsetZ**     | Z position offset of first person camera                                                        |
 | **firstPersonRotOffsetX**     | X rotation offset of first person camera                                                        |
 | **firstPersonRotOffsetY**     | Y rotation offset of first person camera                                                        |
 | **firstPersonRotOffsetZ**     | Z rotation offset of first person camera                                                        |
-| **cam360ForwardOffset**       | 360 camera position offset forwards                                                             |
-| **cam360UpOffset**            | 360 camera position offset upwards                                                              |
-| **cam360RightOffset**         | 360 camera position offset to the right                                                         |
-| **cam360XTilt**               | X tilt rotation relative to the forward of 360 camera                                           |
-| **cam360ZTilt**               | Z tilt rotation relative to the forward of 360 camera                                           |
-| **cam360YTilt**               | The Y tilt rotation OFFSET on the 360 camera                                                    |
 | **screenWidth**               | Width of the camera render area                                                                 |
 | **screenHeight**              | Height of the camera render area                                                                |
 | **screenPosX**                | X position of the camera in the Beat Saber window                                               |
