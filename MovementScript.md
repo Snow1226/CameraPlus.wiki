@@ -35,6 +35,11 @@ A sample script with the same content is generated when CameraPlus is started.
             "y": -15,
             "z": 0
         },
+        "StartHeadOffset": {       //"StartHeadOffset"  : (Optional) Only when TurnToHead or TurnToHeadUseCameraSetting is enabled
+            "x": 0,　　　　　　　　　　　　　　　　　　　　　 Offset when pointing the camera towards the HMD(the center of the HMD is 0,0,0).
+            "y": 0,
+            "z": 0
+        },
         "EndPos": {                //"EndPos"           : The position where the camera ends.
             "x": 2,
             "y": 1,
@@ -44,6 +49,11 @@ A sample script with the same content is generated when CameraPlus is started.
         "EndRot": {                //"EndRot"           : The rotation at which the camera ends.
             "x": 15,
             "y": -40,
+            "z": 0
+        },
+        "EndHeadOffset": {         //"EndHeadOffset"    : (Optional) Only when TurnToHead or TurnToHeadUseCameraSetting is enabled
+            "x": 0,　　　　　　　　　　　　　　　　　　　　 　Offset when pointing the camera towards the HMD(the center of the HMD is 0,0,0).
+            "y": 0,
             "z": 0
         },
         "TurnToHead": false,       //"TurnToHead"       : If true, this section will point the camera at the HMD.
