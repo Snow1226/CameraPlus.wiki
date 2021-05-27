@@ -1,9 +1,13 @@
 ## Movement Script
 The sample script described in MovementScriptPath is located in the "Beat Saber\UserData\CameraPlus\Scripts" folder.
-movementScriptPath should contain either a "fullpath including the file name + extension" or "file name + extension json".
-ex) 
-1. movementScriptpath = "C:\Program Files(x86)\Steam\steamapps\common\Beat Saber\UserData\CameraPlus\Scripts\ExampleMovementScript.json"
-2. movementScriptpath = "ExampleMovementScript.json"
+MovementScriptPath must be "filename + extension json".  
+
+### Note  
+Due to the change in path control, even if you write the full path, it will refer to the "Beat Saber\UserData\CameraPlus\Scripts" folder.  
+This is a countermeasure for SongScript support and unnecessary access when changing the profile. please note that.  
+
+### ex)   
+movementScriptpath = "ExampleMovementScript.json"
 
 ## Users of regions that use commas for the decimal point
 By definition in the JSON file, the decimal point must use a dot.  
