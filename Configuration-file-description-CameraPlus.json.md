@@ -11,6 +11,7 @@ Edit that file to configure Profile change:
 | **MultiplayerProfile**      | Enter the [profile name] to be read in the Multiplay scene.<br>If value here, the profile will not be switched between the multiplayer lobby and the game.|
 | **ProfileLoadCopyMethod**   | It is a switch of the profile switching method.<br>If set to true, the settings will be overwritten and copied from the Profile folder to the UserData / CameraPlus folder.<br>If false, each profile folder will be read directly.|
 | **CameraQuadLayer**         | Changes the display layer of the third person camera. Basically, do not move it from zero.|
+| **ScreenFillBlack**         | If set to True, the background of the camera window will be filled with black.|
 ### What is a [profile name]?
 Enter the folder name under UserData/.cameraplus/Profiles/<br>
 Be sure to put each cfg file in the folder.
