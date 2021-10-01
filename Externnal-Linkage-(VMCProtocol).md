@@ -5,11 +5,6 @@ You can control the camera position such as [VirtualMotionCapture](https://vmc.i
 ![ExternalLinkage](https://github.com/Snow1226/CameraPlus/blob/master/img/4.10.0_Menu_ExternalLinkage_Sender.png)
 
 ### 1) Sender Button
-You need to enable Fit to Screen from the Layout menu to enable the Sender button.  
-As a function, it is not necessary to fit separately, but when performing screen composition with **VMC**,   
-there are less troubles, so I can write restrictions now.  
-We will add release options for other uses.  
-
 ![VMC](https://github.com/Snow1226/CameraPlus/blob/master/img/vmcControlWPF_eng.png)
 
 Check Enable OSC motion receiver of VMC Protocol Motion receiver from Setting of **VMC**, Check the Port number.
