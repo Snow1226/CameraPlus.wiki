@@ -61,6 +61,9 @@ A sample script with the same content is generated when CameraPlus is started.
             "z": 0
         },
         "TurnToHead": false,       //"TurnToHead"       : If true, this section will point the camera at the HMD.
+        "TurnToHeadHorizontal": false,
+                                   //"TurnToHeadHorizontal"
+                                                        : Limit TurnToHead to horizontal rotation only.
         "Duration": 4,             //"Duration"         : The time it takes for the transition to start / end / rotate.
         "Delay": 0,                //"Delay"            : the time to wait before proceeding to the next move.
         "EaseTransition": true     //"EaseTransition"   : If false, the transition between start / end will be linear. Otherwise, the transition is slower from the beginning to the end and faster.
