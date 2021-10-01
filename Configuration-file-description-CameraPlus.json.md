@@ -1,5 +1,5 @@
 ## RootConfig
-After you run the game once, a `CameraPlus.ini` file is created within the folder Beat Saber\UserData. This file controls profile switching between menu scenes and game scenes.
+After you run the game once, a `CameraPlus.json` file is created within the folder Beat Saber\UserData. This file controls profile switching between menu scenes and game scenes.
 Edit that file to configure Profile change:
 
 | Parameter                   | Description                                                                                  |
