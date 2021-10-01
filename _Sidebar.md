@@ -6,3 +6,4 @@
     * [Converter](https://github.com/Snow1226/CameraPlus/wiki/Convert-to-Camera2-Setting)
   * External Linkage
     * [VMCProtocol](https://github.com/Snow1226/CameraPlus/wiki/Externnal-Linkage-(VMCProtocol))
+    * [Simple MR](https://github.com/Snow1226/CameraPlus/wiki/Simple-MR-function-(This-feature-is-still-incomplete))
