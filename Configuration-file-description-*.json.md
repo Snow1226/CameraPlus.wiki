@@ -4,47 +4,69 @@ Edit that file to configure CameraPlus:
 
 | Parameter                     | Description                                                                                     |
 |-------------------------------|-------------------------------------------------------------------------------------------------|
-| **LockScreen**                | Locks the window from being resized or moved.                                                   |
-| **LockCamera**                | Grab the in-game camera preview and make it immobile.                                           |
-| **LockCameraDrag**            | Grab the in-game camera preview and move it without saving the position.                        |
-| **fov**                       | Horizontal field of view of the camera                                                          |
-| **antiAliasing**              | Anti-aliasing setting for the camera (1, 2, 4 or 8 only)                                        |
-| **renderScale**               | The resolution scale of the camera relative to game window (similar to supersampling for VR)    |
-| **positionSmooth**            | How much position should smooth **(SMALLER NUMBER = SMOOTHER)**                                 |
-| **rotationSmooth**            | How much rotation should smooth **(SMALLER NUMBER = SMOOTHER)**                                 |
-| **cam360Smoothness**          | How smoothly the 360 cam snaps to lane changes **(SMALLER NUMBER = SMOOTHER)**                  |
-| **cam360RotateControlNew**    | Set to False if you don't like the new 360 degree control.                                      |
-| **thirdPerson**               | Whether third person camera is enabled                                                          |
-| **showThirdPersonCamera**     | Whether or not the third person preview camera is visible                                       |
-| **use360Camera**              | Whether the 360 camera is used                                                                  |
-| **turnToHead**                | will point the camera at the HMD.                                                               |
-| **posx**                      | X position of third person camera (incluede 360deg)                                             |
-| **posy**                      | Y position of third person camera (incluede 360deg)                                             |
-| **posz**                      | Z position of third person camera (incluede 360deg)                                             |
-| **angx**                      | X rotation of third person camera (incluede 360deg)                                             |
-| **angy**                      | Y rotation of third person camera (incluede 360deg)                                             |
-| **angz**                      | Z rotation of third person camera (incluede 360deg)                                             |
-| **firstPersonPosOffsetX**     | X position offset of first person camera                                                        |
-| **firstPersonPosOffsetY**     | Y position offset of first person camera                                                        |
-| **firstPersonPosOffsetZ**     | Z position offset of first person camera                                                        |
-| **firstPersonRotOffsetX**     | X rotation offset of first person camera                                                        |
-| **firstPersonRotOffsetY**     | Y rotation offset of first person camera                                                        |
-| **firstPersonRotOffsetZ**     | Z rotation offset of first person camera                                                        |
-| **screenWidth**               | Width of the camera render area                                                                 |
-| **screenHeight**              | Height of the camera render area                                                                |
-| **screenPosX**                | X position of the camera in the Beat Saber window                                               |
-| **screenPosY**                | Y position of the camera in the Beat Saber window                                               |
-| **NoodleTrack**               | If set to true, the camera will follow the player track of the noodle extension.                |
-| **MultiplayerNumber**         | Shift the central axis of the camera to the participants in the official mulch.<br>(0=Off, 1=Host, 2~=Participants)|
-| **DisplayMultiPlayerNameInfo**| Displays player information in the upper left corner of the screen during official multiplayer. |
-| **layer**                     | Layer to render the camera on **(HIGHER NUMBER = top)**                                         |
-| **fitToCanvas**               | Force camera to stretch to fit window                                                           |
-| **transparentWalls**          | Make Walls appear transparent on the camera                                                     |
-| **forceFirstPersonUpRight**   | Lock rotation of first person camera on Z axis to keep the camera upright                       |
-| **Avatar**                    | Switch avatar display layer                                                                     |
-| **debri**                     | Use "link" to follow the game settings, and "show" and "hide" to force display/hide.            |
-| **HideUI**                    | Hide the official UI in the cam+ screen.                                                        |
-| **movementScriptPath**        | Enter the script file name, including the json extension.                                       |
-| **movementAudioSync**         | If true, syncs the move script migration process to gameplay songs.<br>Therefore, the script will not work in the menu. If you want to work with the menu, set it to false and use the Unity timer.<br>In this case, the script operation depends on the load time and so on.|
-| **songSpecificScript**        | If you set it to true and put "SongScript.json" in the CustomSong folder,<br>that script will be given priority at the beginning of the song.|
-
+| CameraType                | "FirstPesron" or "ThirdPerson"                                                                  |
+| FieldOfView               | Horizontal field of view of the camera                                                          |
+| Layer                     | Layer to render the camera on **(HIGHER NUMBER = top)**                                         |
+| AntiAliasing              | Anti-aliasing setting for the camera (1, 2, 4 or 8 only)                                        |
+| RenderScale               | The resolution scale of the camera relative to game window (similar to supersampling for VR)    |
+||
+| **`VisibleObject`**       |
+| PreviewCamera             | Whether or not the third person preview camera is visible                                       |
+| Avatar                    | Whether to display the avatar in the cam + window.                                              |
+| UI                        | Whether to display the game UI in the cam + window.                                             |
+| Wall                      | Whether to display the inside wall in the cam + window.                                         |
+| WallFrame                 | Whether to display the wall frame in the cam + window.                                          |
+| Saber                     | Whether to display the saber in the cam + window.                                               |
+| CutParticles              | Not working yet.                                                                                |
+| Notes                     | Whether to display the notes in the cam + window.                                               |
+| Debris                    | Use "Link" to follow the game settings, and "Visible" and "Hidden" to force display/hide.       |
+||
+| **`WindowRect`**          | 
+| FitToCanvas               | Force camera to stretch to fit window                                                           |
+| x, y                      | x and y position of the camera in the Beat Saber window                                         |
+| width                     | Width of the camera render area                                                                 |
+| height                    | Height of the camera render area                                                                |
+||
+| ThirdPersonPos            | Input values have x, y, and z.　position of third person camera (incluede 360deg).              |
+| ThirdPersonRot            | Input values have x, y, and z.　rotation of third person camera (incluede 360deg).              |
+| FirstPersonPos            | Input values have x, y, and z.　position offset of first person camera.                         |
+| FirstPersonRot            | Input values have x, y, and z.　rotation offset of first person camera.                         |
+| TurnToHeadOffset          | Input values have x, y, and z.　position offset of TurnToHead option.                           |
+||
+| **`MovementScript`**|
+| MovementScript            | Enter the script file name, including the json extension.                                       |
+| UseAudioSync              | If true, syncs the move script migration process to gameplay songs.<br>Therefore, the script will not work in the menu. If you want to work with the menu, set it to false and use the Unity timer.<br>In this case, the script operation depends on the load time and so on.|
+| SongSpecificScript        | If you set it to true and put "SongScript.json" in the CustomSong folder,<br>that script will be given priority at the beginning of the song.|
+||
+| **`CameraLock`**|
+| LockScreen                | Locks the window from being resized or moved.                                                   |
+| LockCamera                | Grab the in-game camera preview and make it immobile.                                           |
+| DontSaveCameraDrag        | Grab the in-game camera preview and move it without saving the position.                        |
+||
+| **`CameraExtensions`**|
+| PositionSmooth            | How much position should smooth **(SMALLER NUMBER = SMOOTHER)**                                 |
+| RotationSmooth            | How much rotation should smooth **(SMALLER NUMBER = SMOOTHER)**                                 |
+| Rotation360Smooth         | How smoothly the 360 cam snaps to lane changes **(SMALLER NUMBER = SMOOTHER)**                 |
+| FirstPersonCameraForceUpRight| Lock rotation of first person camera on Z axis to keep the camera upright                    |
+| Follow360Map              | Whether the 360 camera is used                                                                  |
+| Follow360MapUseLegacyProcess   | Set to true to return to the initial 360 degree control. I will delete it eventually.      |
+| FollowNoodlePlayerTrack   | If set to true, the camera will follow the player track of the noodle extension.                |
+| TurnToHead                | will point the camera at the HMD.                                                               |
+| TurnToHeadHorizontal      | Limit TurnToHead to horizontal rotation only.                                                   |
+||
+| **`Multiplayer`**|
+| TargetPlayerNumber        | Shift the central axis of the camera to the participants in the official mulch.<br>(0=Off, 1=Host, 2~=Participants)|
+| DisplayPlayerInfo         | Displays player information in the upper left corner of the screen during official multiplayer. |
+||
+| **`VMCProtocol`**|
+| Mode                      | Select "Disable", "Sender" or "Receiver". <br>"Sender" sends camera location information via VMC Protocol.<br>"Receiver" requires VMC VatarMod. Receive camera location information via VMC Protocol.|
+| Address                   | Only "Sender" mode. Enter the destination IP address.                                           |
+| Port                      | Only "Sender" mode. Enter the destination port.                                                 |
+||
+| **`WebCamera`**           | 
+| WebCameraName             | Device name of the webcam to connect.                                                          |
+| AutoConnect               | Automatically connects to the webcam when CameraConfig.json is loaded. Beware of delivery accidents.|
+| ChromaKeyColor            | Input values have Red, Green, and Blue. The color of the specified value is transparent as chroma key.|
+| ChromaKeyHue              | Chroma key HSV range setting.                                                                   |
+| ChromaKeySaturation       | Chroma key HSV range setting.                                                                   |
+| ChromaKeyBrightness       | Chroma key HSV range setting.                                                                   |
