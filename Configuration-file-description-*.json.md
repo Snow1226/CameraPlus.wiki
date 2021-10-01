@@ -1,5 +1,5 @@
 ## CameraConfig
-After you run the game once, a `cameraplus.cfg` or `customcamera*.cfg` file is created within the folder Beat Saber\UserData\CameraPlus. Any cfg files located in this folder will be used to render additional cameras.
+After you run the game once, a `cameraplus.json` or `customcamera*.json` file is created within the folder Beat Saber\UserData\CameraPlus. Any Config files located in this folder will be used to render additional cameras.
 Edit that file to configure CameraPlus:
 
 | Parameter                     | Description                                                                                     |
