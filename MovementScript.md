@@ -66,6 +66,15 @@ A sample script with the same content is generated when CameraPlus is started.
                                                         : Limit TurnToHead to horizontal rotation only.
         "Duration": 4,             //"Duration"         : The time it takes for the transition to start / end / rotate.
         "Delay": 0,                //"Delay"            : the time to wait before proceeding to the next move.
+        "VisibleObject": {
+          "avatar": true,          //"avatar"           : (Optional) Hide the target object in this section.
+          "ui": true,              //"ui                : (Optional) Hide the target object in this section.
+          "wall" : false,          //"wall"             : (Optional) Hide the target object in this section.
+          "wallFrame" : true,      //"wallFrame"        : (Optional) Hide the target object in this section.
+          "saber" : true,          //"saber"            : (Optional) Hide the target object in this section.
+          "notes" : true,          //"notes"            : (Optional) Hide the target object in this section.
+          "debris" : false         //"debris"           : (Optional) Hide the target object in this section.
+        },
         "EaseTransition": true     //"EaseTransition"   : If false, the transition between start / end will be linear. Otherwise, the transition is slower from the beginning to the end and faster.
 
     }
