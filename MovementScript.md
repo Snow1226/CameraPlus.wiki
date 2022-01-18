@@ -32,7 +32,7 @@ A sample script with the same content is generated when CameraPlus is started.
             "x": 2,
             "y": 1.75,
             "z": -2,
-            "FOV": 90              //"FOV"              : StartFOV (Optional)
+            "FOV": 90              //"FOV"              : (Optional) StartFOV 
         },
         "StartRot": {              //"StartRot"         : The rotation at which the camera starts (0,0,0 looks straight at the main menu).
             "x": 15,
@@ -48,7 +48,7 @@ A sample script with the same content is generated when CameraPlus is started.
             "x": 2,
             "y": 1,
             "z": 9,
-            "FOV": 40              //"FOV"              : EndFOV (Optional)
+            "FOV": 40              //"FOV"              : (Optional) EndFOV 
         },
         "EndRot": {                //"EndRot"           : The rotation at which the camera ends.
             "x": 15,
