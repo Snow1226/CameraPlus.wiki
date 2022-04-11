@@ -11,7 +11,6 @@ Edit that file to configure CameraPlus:
 | RenderScale               | The resolution scale of the camera relative to game window (similar to supersampling for VR)    |
 ||
 | **`VisibleObject`**       |
-| PreviewCamera             | Whether or not the third person preview camera is visible                                       |
 | Avatar                    | Whether to display the avatar in the cam + window.                                              |
 | UI                        | Whether to display the game UI in the cam + window.                                             |
 | Wall                      | Whether to display the inside wall in the cam + window.                                         |
@@ -44,6 +43,8 @@ Edit that file to configure CameraPlus:
 | DontSaveCameraDrag        | Grab the in-game camera preview and move it without saving the position.                        |
 ||
 | **`CameraExtensions`**|
+| PreviewCamera             | Whether or not the third person preview camera is visible                                       |
+| PreviewCameraVROnly       | If true, the preview camera will only be visible from the HMD.                                   |
 | PositionSmooth            | How much position should smooth **(SMALLER NUMBER = SMOOTHER)**                                 |
 | RotationSmooth            | How much rotation should smooth **(SMALLER NUMBER = SMOOTHER)**                                 |
 | Rotation360Smooth         | How smoothly the 360 cam snaps to lane changes **(SMALLER NUMBER = SMOOTHER)**                 |
