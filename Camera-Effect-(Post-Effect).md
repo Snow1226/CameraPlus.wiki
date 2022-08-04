@@ -15,6 +15,8 @@ Because it is a pseudo-reproduction, the settings are different from the actual 
 * Focus Distance : Specify the distance to focus from the camera. If Auto Distance is enabled, the distance to the HMD will continue to be calculated automatically.
 * Focus Range : Specify the distance of the focus range centered on Focus Distance. The range of Focus Range * 2 centered on Focus Distance will be in focus.
 * Blur Radius : Blur strength. It is recommended to operate between 0.1 and 5.0. 5.0 or higher can be used as a screen effect without focusing.
+![DoF](https://user-images.githubusercontent.com/60577579/182895355-36401c22-51dd-446c-9c0e-79dcedc130e3.png)
+
 
 ## 2. Outline(Edge) Effect 
 An effect that emphasizes the outlines of objects in the game, or only draw the outlines.  
@@ -25,6 +27,7 @@ An effect that emphasizes the outlines of objects in the game, or only draw the 
 ## 3. Wipe Effect
 Cut the camera plus window round or from the top, bottom, left and right, this effect switches to the window behind it or fills it with a single color.
 ### According to Unity's specifications, the front window to apply the effect must not cover all the back window.
+![WipeWork](https://user-images.githubusercontent.com/60577579/182893576-00b4d698-3705-4b36-bd9a-7f4601cca237.png)
 
 * Wipe Type :
 > * "Circle" Cuts the outside of the circle.
