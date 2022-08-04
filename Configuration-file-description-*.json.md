@@ -71,3 +71,18 @@ Edit that file to configure CameraPlus:
 | ChromaKeyHue              | Chroma key HSV range setting.                                                                   |
 | ChromaKeySaturation       | Chroma key HSV range setting.                                                                   |
 | ChromaKeyBrightness       | Chroma key HSV range setting.                                                                   |
+||
+| **`CameraEffect`**        | 
+| EnableDOF                 | Enable Depth of Field Effect.                                                                   |
+| DOFFocusDistance          | Specify the distance to focus from the camera.                                                  |
+| DOFFocusRange             | Specify the distance of the focus range centered on Focus Distance.                             |
+| DOFBlurRadius             | Blur strength.                                                                                  |
+| DOFAutoDistance           | Automatically set DOFFocusDistance. Distances are always calculated while Enable.               |
+| WipeProgress              | Indicates the progress of wiping. 0 is no effect, 1 is completely cut.　                        |
+| WipeType                  |"Circle" Cuts the outside of the circle.<br>"Left to Right", "Right to Left", "Top to Bottom", "Bottom to Top" Cut the screen in the specified direction.|
+| WipeCircleCenter          | You can change the center of the circle only when Type is Circle.                               |
+| EnableOutline             | Enable Outline(Edge) Effect.                                                                    |
+| OutlineOnly               | If set to 0, the outline will be added to the original screen.<br>If set to 1, the area other than the outline will be dyed with the Background Color.<br>Since it is variable between 0 to 1, you can adjust the degree of mixing.|
+| OutlineColor              | Change the outline color in RGB.                                                                |
+| OutlineBGColor            | Change the color other than the outline in RGB.                                                 |
+
