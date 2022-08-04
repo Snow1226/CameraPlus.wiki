@@ -27,8 +27,8 @@ Cut the camera plus window round or from the top, bottom, left and right, this e
 ### According to Unity's specifications, the front window to apply the effect must not cover all the back window.
 
 * Wipe Type :
-> * "Circle" Cuts or fills the outside of the circle.
-> * "Left to Right", "Right to Left", "Top to Bottom", "Bottom to Top" Cut or fill the screen in the specified direction.
+> * "Circle" Cuts the outside of the circle.
+> * "Left to Right", "Right to Left", "Top to Bottom", "Bottom to Top" Cut the screen in the specified direction.
 * Wipe Progress : Indicates the progress of wiping. 0 is no effect, 1 is completely cut. 
 * Center : You can change the center of the circle only when Type is Circle. (0,0) points to the center, (-0.5, -0.5) points to the top left, and (0.5, 0.5) points to the bottom right. This is a constant value regardless of the size or shape of the window.
-* Transparent : Make the clipping part transparent with Enable. **If there is no other window behind it, drawing will be stopped.** Fill with the color specified in Disable.
+
