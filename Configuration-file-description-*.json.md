@@ -72,7 +72,7 @@ Edit that file to configure CameraPlus:
 | ChromaKeySaturation       | Chroma key HSV range setting.                                                                   |
 | ChromaKeyBrightness       | Chroma key HSV range setting.                                                                   |
 ||
-| **`CameraEffect`**        | 
+| **`CameraEffect`**        | [**Check Camera Effect Page**](https://github.com/Snow1226/CameraPlus/wiki/Camera-Effect-(Post-Effect))|
 | EnableDOF                 | Enable Depth of Field Effect.                                                                   |
 | DOFFocusDistance          | Specify the distance to focus from the camera.                                                  |
 | DOFFocusRange             | Specify the distance of the focus range centered on Focus Distance.                             |
